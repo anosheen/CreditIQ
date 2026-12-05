@@ -1,0 +1,18 @@
+CreditIQ — Model Results Summary
+
+              Model  ROC_AUC  Average_Precision  Brier_Score
+Logistic Regression   0.7371             0.2192       0.2069
+      Random Forest   0.7450             0.2245       0.1842
+
+Best model by ROC-AUC: Random Forest
+Overall difficulty rate: 8.07%
+Lowest-risk decile: 1.45%
+Highest-risk decile: 25.57%
+
+Top 5 predictive features:
+             Feature  Importance    Std
+        EXT_SOURCE_2      0.0604 0.0032
+        EXT_SOURCE_3      0.0572 0.0069
+        EXT_SOURCE_1      0.0147 0.0021
+CREDIT_ANNUITY_RATIO      0.0107 0.0013
+    EMPLOYMENT_YEARS      0.0088 0.0011
