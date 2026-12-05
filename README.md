@@ -38,14 +38,15 @@ The project combines exploratory data analysis, data cleaning, feature engineeri
 ## Tableau Dashboards
 
 ### Loan Portfolio Risk
+Explore repayment outcomes and risk patterns across income groups, credit-to-income ratios, payment burden, and age groups.
 
-Explores repayment outcomes and differences in observed repayment-difficulty rates across applicant groups.
+[View Loan Portfolio Risk Dashboard](https://public.tableau.com/views/CreditIQCreditRiskPortfolioAnalytics/CreditIQLoanPortfolioRisk)
 
 ### Model Performance
+Compare Logistic Regression and Random Forest using ROC-AUC, predicted risk deciles, ROC curves, and feature importance.
 
-Compares predictive models, ROC curves, predicted risk deciles, and feature importance.
+[View Model Performance Dashboard](https://public.tableau.com/views/CreditIQCreditRiskPortfolioAnalytics/CreditIQModelPerformance)
 
-*Interactive Tableau Public links will be added after publishing.*
 
 ## Repository Structure
 
